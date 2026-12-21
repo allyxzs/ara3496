@@ -1,0 +1,33 @@
+{
+ "n": 3496,
+ "name": "Harvest & Storage Watering Calculator",
+ "function": "estimates watering for harvest crates: litres per week, per plant and across the season",
+ "palette": "#f59e0b",
+ "layout": "rail",
+ "port": 34960,
+ "defaults": [
+  10.0,
+  2.5,
+  8.0,
+  15.0
+ ],
+ "result": [
+  170.0,
+  21.25,
+  17.0,
+  3.04
+ ],
+ "inputs": [
+  "Plants / pots",
+  "Litres per plant per week",
+  "Weeks",
+  "Rain offset (%)"
+ ],
+ "outputs": [
+  "Total litres",
+  "Litres per week",
+  "Litres per plant (season)",
+  "Average litres per day"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M22 48 H98 L88 100 H32Z M35 48 #f59e0b40 22 80 22 85 48\" fill=\"none\" stroke=\"#f59e0b\" stroke-width=\"7\"/><path d=\"M28 68 H92 M32 86 H88\" stroke=\"#f59e0b\" stroke-width=\"4\"/></svg>"
+}
